@@ -1,13 +1,11 @@
-# Getting started
-
-## Prerequisites
+# Prerequisites
 
 We don't require much bug these are the minimum requirements. 
 
 - Php 7.2
 - Laravel 6 or higher
 
-## Installation  
+# Installation  
 
 The package can be installed using composer.
 
