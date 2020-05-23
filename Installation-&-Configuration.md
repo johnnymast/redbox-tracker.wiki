@@ -52,4 +52,3 @@ And update the <code>$listen</code> array with:
     ];
 ```
 
-## Usefull links
