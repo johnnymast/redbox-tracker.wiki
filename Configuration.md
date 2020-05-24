@@ -4,6 +4,11 @@ php artisan vendor:publish --provider="Redbox\Tracker\Providers\TrackerServicePr
 
 ## Middleware
 
+```php
+  'middleware' => [
+    'attach' => ['web']
+  ]
+```
 
 
 ## Track users
