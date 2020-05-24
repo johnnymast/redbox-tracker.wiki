@@ -8,6 +8,10 @@ php artisan vendor:publish --provider="Redbox\Tracker\Providers\TrackerServicePr
 
 ## Track users
 
+```php
+  'track_authenticated_users' => false,
+  'track_unauthenticated_users' => true,
+```
 
 ## Allowed HTTP request methods
 
