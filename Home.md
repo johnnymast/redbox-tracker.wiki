@@ -1,6 +1,6 @@
 <img src="https://user-images.githubusercontent.com/121194/82691564-6b57da80-9c5e-11ea-87ec-639ad2255e8a.png" title="Say hello to octocat for me"  />
 
-Welcome to the Redbox-tracker wiki! As you might have noticed this page is still work in progress. This package is inspired by [Laravel Visitor Tracker](https://github.com/voerro/laravel-visitor-tracker) but has more features then the original package.
+Welcome to the Redbox-tracker wiki! This package is inspired by [Laravel Visitor Tracker](https://github.com/voerro/laravel-visitor-tracker) but has more features then the original package.
 
 
 ## Features
