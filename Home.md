@@ -5,7 +5,7 @@ Welcome to the Redbox-tracker wiki! This package is inspired by [Laravel Visitor
 
 # Features
 
-We pack a good set of features that are all about tracking visitors to your website. Below I will highlight some of the features that redbox-tracker has to offer.
+We pack a good set of features that are all about tracking visitors to your website. Below I will highlight some of the features that Redbox-tracker has to offer.
 
 ## Tracking middleware groups
 
@@ -13,7 +13,7 @@ The package will automatically track the default **web** middleware group. This 
 
 ## Events and custom events for new visitors
 
-Every time a new visitor is detected on your website Redbox-tracker will send an event. 
+Every time a new visitor is detected on your website Redbox-tracker will send an event to your Laravel installation. You can change the event to your own event by configuring it in <code>config/tracker.php</code>.
 
 ## Configurable request methods
 
