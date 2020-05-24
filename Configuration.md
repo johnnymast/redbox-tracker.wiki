@@ -15,6 +15,14 @@ php artisan vendor:publish --provider="Redbox\Tracker\Providers\TrackerServicePr
 
 ## Allowed HTTP request methods
 
+```php
+  'allowed_methods' => [
+    'HEAD' => false,
+    'POST' => true,
+    'PUT' => true,
+    'GET' => true,
+  ]
+```
 
 ## Skipping routes
 
