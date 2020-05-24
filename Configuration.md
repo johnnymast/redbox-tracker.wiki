@@ -1,8 +1,10 @@
-## Middleware
-
 ```bash
 php artisan vendor:publish --provider="Redbox\Tracker\Providers\TrackerServiceProvider"
 ```
+
+## Middleware
+
+
 
 ## Track users
 
