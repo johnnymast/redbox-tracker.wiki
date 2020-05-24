@@ -17,3 +17,17 @@ php artisan vendor:publish --provider="Redbox\Tracker\Providers\TrackerServicePr
 
 
 ## Skipping routes
+
+
+```php
+  'skip_routes' => [
+    'login',
+    'logout',
+    'register',
+    'password.confirm',
+    'password.email',
+    'password.request',
+    'password.update',
+    'password.reset',
+  ]
+```
