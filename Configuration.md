@@ -13,10 +13,14 @@ php artisan vendor:publish --provider="Redbox\Tracker\Providers\TrackerServicePr
 
 ## Track users
 
+You have to option to track authenticated visitors to the website. By default the option to not tack authenticated users to keep the visitor logs clear of pollution.
+
 ```php
-  'track_authenticated_users' => false,
-  'track_unauthenticated_users' => true,
+  'track_authenticated_visitors' => false,
+  'track_unauthenticated_visitors' => true,
 ```
+
+The options are here for you to change.
 
 ## Allowed HTTP request methods
 
