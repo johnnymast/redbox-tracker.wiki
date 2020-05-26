@@ -1,8 +1,10 @@
-After installing Redbox-tracker you first need to publish the package. Publishing the package will create the configuration file <code>tracker.php</code> in the config directory.
+After installing Redbox-tracker you first need to publish the package. Publishing the package will create the configuration file <code>tracker.php</code> in the <code>config</code> directory.
 
 ```bash
 php artisan vendor:publish --provider="Redbox\Tracker\Providers\TrackerServiceProvider"
 ```
+This page will go over the configuration options we offer for Redbox-tracker.
+
 
 ## Middleware
 
