@@ -12,7 +12,7 @@ And update the <code>$listen</code> array with:
         Registered::class => [
             SendEmailVerificationNotification::class,
         ],
-        NewVisitorNotification::class => [
+        NewVisitorEvent::class => [
             \App\Listeners\NewvisitorListener::class,
         ]
     ];
