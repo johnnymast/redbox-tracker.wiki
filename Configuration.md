@@ -20,7 +20,7 @@ You have to option to track authenticated visitors to the website. By default th
   'track_unauthenticated_visitors' => true,
 ```
 
-The options are here for you to change.
+The options are here for you to change for you if you wish.
 
 ## Allowed HTTP request methods
 
