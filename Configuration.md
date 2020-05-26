@@ -32,6 +32,8 @@ The options are here for you to change for you if you wish.
 
 ## Allowed HTTP request methods
 
+if you wish to track different kinds of HTTP request methods you can configure them below.
+
 ```php
   'allowed_methods' => [
     'HEAD' => false,
