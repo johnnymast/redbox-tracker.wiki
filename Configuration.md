@@ -45,6 +45,9 @@ Rebox-tracker tracks <code>POST</code>/<code>PUT</code>/<code>GET</code> HTTP re
 
 ## Skipping routes
 
+By default, we do not track a few routes (route names) for login and registering or changing passwords. If you wish not to skip them or you want to skip some of your own routes you can alter the <code>skip_routes</code> in <code>tracker.php</code>. 
+
+
 
 ```php
   'skip_routes' => [
@@ -58,3 +61,5 @@ Rebox-tracker tracks <code>POST</code>/<code>PUT</code>/<code>GET</code> HTTP re
     'password.reset',
   ]
 ```
+
+_Hint: php artisan route:list can help you to identify route names._
