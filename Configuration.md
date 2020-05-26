@@ -32,7 +32,7 @@ The options are here for you to change for you if you wish.
 
 ## Allowed HTTP request methods
 
-Rebox-tracker tracks <code>POST</code>/<code>PUT</code>/<code>GET</code> HTTP request modes. 
+Rebox-tracker tracks <code>POST</code>/<code>PUT</code>/<code>GET</code> HTTP request modes. If you wish to change this you can change that in the <code>allowed_methods</code> array.
 
 ```php
   'allowed_methods' => [
