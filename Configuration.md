@@ -19,6 +19,17 @@ I assume that most of your routes will be created in web.php so Redbox-tracker a
 ```
 Feel free to add or remove middleware or middleware groups to the list. You can even add your own or leave this empty if you wish. 
 
+
+## Events
+
+```php
+  'events' => [
+    'dispatch' => true,
+    'channel' => 'redbox-tracker-new-visitors',
+    'event' => Redbox\Tracker\Events\NewVisitorEvent::class,
+  ],
+```
+
 ## Track users
 
 You have to option to track authenticated visitors to the website. By default the option to not tack authenticated users to keep the visitor logs clear of pollution.
