@@ -22,12 +22,16 @@ Feel free to add or remove middleware or middleware groups to the list. You can 
 
 ## Events
 
+By default, Redbox-tracker will broadcast en event if a new visitor arrived to your website. Changing the <code>dispatch</code>  value to false in <code>events</code> will disable this behavior.
+
+
 ```php
   'events' => [
     'dispatch' => true,
     'channel' => 'redbox-tracker-new-visitors'
   ],
 ```
+If you use Laravel Echo then the <code>channel</code> option might come in handy. This option allows you to configure the channel Laravel Echo uses to listen on for broadcasts.
 
 ## Track users
 
