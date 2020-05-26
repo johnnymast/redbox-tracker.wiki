@@ -25,7 +25,7 @@ You might not want to track every kind of HTTP request method. In fact, the defa
 By default, we skip a set of routes because they may not be worth checking. These routes are mainly the authentication routes for logging in or registering/changing visitor passwords. If you wish to change this you can just add or remove from the **skip_routes** configuration inside <code>config/tracker.php</code>.
 
 ## Installation
-Have a look at the [installation & configuration](Installation) page.
+Have a look at the [installation](Installation) page.
 
 ## Author
 This package is created and maintained by [Johnny Mast](mailto:mastjohnny@gmail.com). In my 28 years of development, I have had many roles in my name. System administrator / Web developer and since 2018 I can add Game Developer to that list.
