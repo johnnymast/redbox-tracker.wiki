@@ -2,10 +2,10 @@
 In <code>App\Providers\EventServiceProvider</code> add 
 
 ```php
-use Redbox\Tracker\Events\NewVisitorNotification;
+use Redbox\Tracker\Events\NewVisitorEvent;
 ```
 
-And update the <code>$listen</code> array with:
+And update the <code>$listen</code> array so i would something like:
 
 ```php
     protected $listen = [
