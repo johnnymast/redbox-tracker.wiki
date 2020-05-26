@@ -25,8 +25,7 @@ Feel free to add or remove middleware or middleware groups to the list. You can 
 ```php
   'events' => [
     'dispatch' => true,
-    'channel' => 'redbox-tracker-new-visitors',
-    'event' => Redbox\Tracker\Events\NewVisitorEvent::class,
+    'channel' => 'redbox-tracker-new-visitors'
   ],
 ```
 
