@@ -1,3 +1,5 @@
+## Publishing the configuration file
+
 ```bash
 php artisan vendor:publish --provider="Redbox\Tracker\Providers\TrackerServiceProvider"
 ```
