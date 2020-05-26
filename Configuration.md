@@ -8,6 +8,8 @@ This page will go over the configuration options we offer for Redbox-tracker.
 
 ## Middleware
 
+By default, Laravel has two middleware groups (same as their route files) those are <code>web</code> and <code>api</code> 
+
 ```php
   'middleware' => [
     'attach' => ['web']
