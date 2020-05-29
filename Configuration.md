@@ -17,7 +17,7 @@ I assume that most of your routes will be created in web.php so Redbox-tracker a
     'attach' => ['web']
   ]
 ```
-Feel free to add or remove middleware or middleware groups to the list. You can even add your own or leave this empty if you wish. 
+Feel free to add or remove middleware or middleware groups to the list. You can even add your own if you wish. 
 
 
 ## Events
