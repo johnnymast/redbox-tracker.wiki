@@ -8,7 +8,7 @@ This page will go over the configuration options we offer for Redbox-tracker.
 
 ## Middleware
 
-By default, Laravel has two middleware groups (same as their route files) those are <code>web</code> and <code>api</code> (<code>app/Http/Kernel.php</code>). If you add your routes to <code>routes/web.php</code> by default those routes are assigned to the web middleware group (unless stated different by using the middleware() function).
+By default, Laravel has two middleware groups (same as their route files) those are <code>web</code> and <code>api</code> (<code>app/Http/Kernel.php</code>). If you add your routes to <code>routes/web.php</code> by default those routes are assigned to the web middleware group (unless stated otherwise by using the middleware() function).
 
 I assume that most of your routes will be created in web.php so Redbox-tracker attaches itself to the <code>web</code> middleware group as seen below.
 
