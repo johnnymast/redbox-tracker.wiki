@@ -13,7 +13,7 @@ The package will automatically track the default **web** middleware group. This 
 
 ## Events and custom events for new visitors
 
-Every time a new visitor is detected on your website Redbox-tracker will send an event to your Laravel installation. You can change the event to your own event by configuring it in <code>config/tracker.php</code>.
+Every time a new visitor is detected on your website Redbox-tracker will send an event to your Laravel installation. 
 
 ## Configurable request methods
 
