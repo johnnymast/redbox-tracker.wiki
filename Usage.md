@@ -1,5 +1,5 @@
 
-In <code>App\Providers\EventServiceProvider</code> add 
+In your <code>App\Providers\EventServiceProvider</code> add 
 
 ```php
 use Redbox\Tracker\Events\NewVisitorEvent;
