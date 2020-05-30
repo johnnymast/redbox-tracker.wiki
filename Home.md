@@ -9,7 +9,7 @@ We pack a good set of features that are all about tracking visitors to your webs
 
 ## Tracking middleware groups
 
-The package will automatically track the default **web** middleware group. This is awesome because the <b>web</b> mainly exists of anonymous visitors for your website. But of course, you can add your own custom middleware groups to track in the configuration file.
+The package will automatically track the default **web** middleware group. This is awesome because the <b>web</b> mainly exists of anonymous visitors for your website.
 
 ## Events and custom events for new visitors
 
