@@ -17,7 +17,7 @@ Every time a new visitor is detected on your website Redbox-tracker will send an
 
 ## Configurable request methods
 
-You might not want to track every kind of HTTP request method. In fact, the default configuration only allows <b>POST/PUT/GET</b> and <b>HEAD</b> requests wont be tracked. Just like any option in this package, this can be changed in the configuration file (<code>config/tracker.php</code>).  If you wish to only allow the package to track the <b>GET</b> methods you are easily allowed to change this under <code>allowed_methods</code> in the configuration file.
+You might not want to track every kind of HTTP request method. The default configuration allows <b>POST/PUT/GET</b> and <b>HEAD</b> requests wont be tracked. Just like any option in this package, this can be changed in the configuration file (<code>config/tracker.php</code>).  If you wish to only allow the package to track the <b>GET</b> methods you are easily allowed to change this under <code>allowed_methods</code> in the configuration file.
 
 
 ## Skipping unnecessary routes
