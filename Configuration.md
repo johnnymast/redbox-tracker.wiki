@@ -22,7 +22,7 @@ Feel free to add or remove middleware or middleware groups to the list. You can 
 
 ## Events
 
-By default, Redbox-tracker will broadcast en event if a new visitor arrived to your website. Changing the <code>dispatch</code>  value to false in <code>events</code> will disable this behavior.
+By default, Redbox-tracker will broadcast en event if a new visitor arrived at your website. Changing the <code>dispatch</code>  value to false in <code>events</code> will disable this behavior.
 
 
 ```php
