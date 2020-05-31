@@ -1,20 +1,13 @@
 
-In your <code>App\Providers\EventServiceProvider</code> add 
-
-```php
-use Redbox\Tracker\Events\NewVisitorEvent;
-```
-
-And update the <code>$listen</code> array so i would something like:
+In <code>App\Providers\EventServiceProvider</code> and update the <code>$listen</code> array with:
 
 ```php
     protected $listen = [
-        Registered::class => [
-            SendEmailVerificationNotification::class,
-        ],
-        NewVisitorEvent::class => [
-            \App\Listeners\NewvisitorListener::class,
+        // --
+        \Redbox\Tracker\Events\NewVisitorEvent::class => [
+            \App\Listeners\NewVisitorListener::class,
         ]
+        // --
     ];
 ```
 
